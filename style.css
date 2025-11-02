@@ -1,0 +1,61 @@
+
+
+
+body{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fafafa;
+}
+
+.wraper{
+    
+    max-width: 350px;
+    width: 100%;
+    background: #4a984a;
+    padding:30px;
+    border-radius: 20px;
+
+}
+
+.wraper h1{
+    text-align: center;
+}
+
+.container{
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.container .input-box h6{
+    margin-bottom: 20px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.container .input-box input{
+    max-width: 100px;
+    height: 50px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    text-align: center;
+    color: #737373;
+    font-weight: 900;
+}
+
+.fa-equals{
+font-size: 28px;
+color: #fafafa;
+margin-top: 90px;
+width: 100px;
+}
+
+.input-box input::-webkit-inner-spin-button,
+.input-box input::-webkit-outer-spin-button{
+    display: none;
+}
